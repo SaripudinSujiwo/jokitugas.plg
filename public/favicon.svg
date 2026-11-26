@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="jt-bg" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="48%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <radialGradient id="jt-sheen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16 8) rotate(50) scale(48)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="jt-rim" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="jt-t" x1="42" y1="16" x2="42" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="58%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="17" fill="url(#jt-bg)" />
+  <rect x="0" y="0" width="64" height="64" rx="17" fill="url(#jt-sheen)" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="16.25" stroke="url(#jt-rim)" stroke-width="1.5" />
+  <path d="M18 16.5H32.5L30.5 23.5V38C30.5 42.9706 26.4706 47 21.5 47C16.5294 47 12.5 42.9706 12.5 38V37.25C12.5 36.2835 13.2835 35.5 14.25 35.5H17.75C18.7165 35.5 19.5 36.2835 19.5 37.25V38C19.5 39.1046 20.3954 40 21.5 40C22.6046 40 23.5 39.1046 23.5 38V23.5H18C16.6193 23.5 15.5 22.3807 15.5 21V19C15.5 17.6193 16.6193 16.5 18 16.5Z" fill="#FFFFFF" />
+  <path d="M35.5 16.5H49C50.3807 16.5 51.5 17.6193 51.5 19V21C51.5 22.3807 50.3807 23.5 49 23.5H46V44C46 45.3807 44.8807 46.5 43.5 46.5H41.5C40.1193 46.5 39 45.3807 39 44V23.5H33.5L35.5 16.5Z" fill="url(#jt-t)" />
+</svg>
